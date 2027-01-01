@@ -84,9 +84,9 @@ flowchart LR
 
 ### Clinic Management System
 
-A Django and PostgreSQL training demo for scheduling appointments, reviewing requests and simulating payments. Staff use authenticator codes, and the system logs access to appointments. Please use fictional information only.
+**Under development** · Private repository
 
-[![Clinic demo](https://img.shields.io/badge/Open_Clinic_Demo-147D64?style=for-the-badge&logo=django&logoColor=white)](https://clinic-directory.onrender.com/)
+A Django and PostgreSQL project for scheduling appointments, reviewing requests and tracking payments.
 
 ### NodeLab
 
